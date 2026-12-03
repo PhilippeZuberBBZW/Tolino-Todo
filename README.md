@@ -1,62 +1,40 @@
-# Tolino-Todo
+# Mein Tagesplan – Tolino vision 4 HD
 
-Erstelle für das öffentliche GitHub-Repository
-https://github.com/PhilippeZuberBBZW/Tolino-Todo
-eine Webanwendung für einen Tolino vision 4 HD.
+Eine statische, touchfreundliche Tagesplan-App für den Tolino vision 4 HD. Sie
+verwendet kontrastreiche, selbst gezeichnete SVG-Symbole statt geräteabhängiger
+Emojis. Es gibt keine externen Abhängigkeiten und keine Serveranbindung.
 
-Anforderungen:
+## Bedienung
 
-1. Lege eine statische Webanwendung auf dem Branch „main“ an:
-   - index.html
-   - styles.css
-   - app.js
-   - README.md
+- **Kinderansicht:** Tippe auf eine Symbolkachel, wenn der Schritt erledigt ist.
+  Sie wird ausgeblendet und dauerhaft im Browserspeicher dieses Geräts
+  gespeichert.
+- **Bearbeiten:** Tippe auf **Bearbeiten**, um Symbole hinzuzufügen oder die
+  Reihenfolge zu ändern. Die Kacheln selbst sind in diesem Modus nicht löschbar
+  durch Antippen; zum Löschen dient ausschließlich die separate **×**-Taste.
+- Mit **←** und **→** verschiebst du Kacheln. Tippe auf **Fertig**, um zur
+  Kinderansicht zurückzukehren.
+- Der Bearbeiten-Knopf ist auch die einzige Möglichkeit, entfernte Kacheln
+  wieder hinzuzufügen.
 
-2. Kinderansicht:
-   - Zeige ausschließlich große, beschriftungslose Icon-Kacheln.
-   - Beim Antippen einer Kachel soll sie verschwinden.
-   - Das Verschwinden muss dauerhaft sein und deshalb im localStorage gespeichert werden.
-   - Keine Texteingabe in der Kinderansicht.
-   - Die App soll touchfreundlich und für den E-Ink-Bildschirm stark kontrastiert sein.
+Beim ersten Start erscheinen vier Symbole: Zähneputzen, Bett, Essen und Bücher.
+Der Zustand wird unter `tolino-todo.tiles.v1` in `localStorage` gespeichert.
+Der Browserspeicher ist an den jeweiligen Browser und das Gerät gebunden.
 
-3. Bearbeiten-Modus:
-   - Füge einen gut sichtbaren „Bearbeiten“-Knopf hinzu.
-   - Im Bearbeiten-Modus können Eltern zusätzliche Icon-Kacheln hinzufügen.
-   - Stelle eine kleine Auswahl fertiger Unicode-/Emoji-Icons bereit.
-   - Es ist keine Texteingabe nötig.
-   - Kacheln können im Bearbeiten-Modus entfernt werden.
-   - Die Reihenfolge kann mit „links“-/„rechts“-Knöpfen oder mit einfachen Pfeil-Knöpfen geändert werden.
-   - Ein „Fertig“-Knopf beendet den Bearbeiten-Modus.
-   - Das Bearbeiten darf nicht versehentlich Kacheln löschen.
+## Lokal starten
 
-4. Standardinhalt:
-   - Beim ersten Öffnen mindestens vier Beispiel-Kacheln anzeigen.
-   - Beispiele: Zähne putzen, Bett, Essen, Bücher.
-   - Verwende ausschließlich Icon-Darstellungen.
+Öffne `index.html` direkt im Browser oder veröffentliche den Inhalt dieses
+Ordners als statische Website. Kein Build-Schritt ist erforderlich.
 
-5. Technik:
-   - Verwende möglichst reines HTML, CSS und JavaScript.
-   - Keine externen JavaScript- oder CSS-Abhängigkeiten.
-   - Keine Serveranbindung.
-   - Verwende localStorage unter einem eindeutigen Schlüssel.
-   - Die Dateien müssen auch auf einem älteren Browser des Tolino funktionieren.
-   - Keine Emojis verwenden, deren Darstellung zu stark von der Schrift des Geräts abhängt.
-   - Bevorzugt: schlichtes, gut erkennbare Unicode-Symbole.
+## GitHub Pages
 
-6. GitHub Pages:
-   - Aktiviere GitHub Pages für das Repository.
-   - Verwende als Quelle den Branch „main“ und den Ordner „/ (root)“.
-   - Wenn GitHub Pages nicht per API aktiviert werden kann, gib mir die exakten Einstellungen oder Schritte an.
+Die GitHub-Pages-Einstellung dieses Repositorys konnte aus dieser Umgebung
+nicht per API geändert werden. Aktiviere sie in GitHub:
 
-7. Abschließende Prüfung:
-   - Prüfe, ob alle Dateien committed wurden.
-   - Prüfe, ob die Seite lokal technisch korrekt lädt.
-   - Prüfe mindestens die folgenden Abläufe:
-     - Kachel antippen und dauerhaft entfernen
-     - Seite neu laden
-     - Bearbeiten-Modus öffnen
-     - Icon hinzufügen
-     - Icon entfernen
-     - Reihenfolge ändern
-     - Bearbeiten-Modus verlassen
-   - Aktualisiere README.md mit Beschreibung und kurzer Bedienungsanleitung.
+1. Öffne **Settings** → **Pages** im Repository
+   [PhilippeZuberBBZW/Tolino-Todo](https://github.com/PhilippeZuberBBZW/Tolino-Todo/settings/pages).
+2. Wähle unter **Build and deployment** bei **Source** die Option **Deploy from
+   a branch**.
+3. Wähle als Branch **main** und als Ordner **/(root)** und klicke **Save**.
+4. Warte auf die Veröffentlichung. Die Website ist anschließend unter
+   `https://philippezuberbbzw.github.io/Tolino-Todo/` erreichbar.
