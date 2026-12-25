@@ -25,16 +25,3 @@ Der Browserspeicher ist an den jeweiligen Browser und das Gerät gebunden.
 
 Öffne `index.html` direkt im Browser oder veröffentliche den Inhalt dieses
 Ordners als statische Website. Kein Build-Schritt ist erforderlich.
-
-## GitHub Pages
-
-Die GitHub-Pages-Einstellung dieses Repositorys konnte aus dieser Umgebung
-nicht per API geändert werden. Aktiviere sie in GitHub:
-
-1. Öffne **Settings** → **Pages** im Repository
-   [PhilippeZuberBBZW/Tolino-Todo](https://github.com/PhilippeZuberBBZW/Tolino-Todo/settings/pages).
-2. Wähle unter **Build and deployment** bei **Source** die Option **Deploy from
-   a branch**.
-3. Wähle als Branch **main** und als Ordner **/(root)** und klicke **Save**.
-4. Warte auf die Veröffentlichung. Die Website ist anschließend unter
-   `https://philippezuberbbzw.github.io/Tolino-Todo/` erreichbar.
